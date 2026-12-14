@@ -4,7 +4,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Samartha%20Sarad%6ba&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%2FML%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20IoT%20%E2%80%A2%20Blockchain&descAlignY=57&descSize=16" width="100%" alt="Samartha Saradka profile banner" />
 </div>
 
-<h1 align="center">Hey, I'm Samartha 👋</h1>
+<h1 align="center">Hey, I'm Samartha S</h1>
 
 <p align="center">
   I'm a <strong>3rd-year Computer Science Engineering student at RV College of Engineering (RVCE)</strong>.<br/>
